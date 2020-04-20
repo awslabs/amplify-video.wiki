@@ -1,0 +1,11 @@
+* [Home](https://github.com/awslabs/amplify-video/wiki)
+* [Installation](https://github.com/awslabs/amplify-video/wiki/Installation)
+* Quickstarts
+  * [Live Streaming](https://github.com/awslabs/amplify-video/wiki/Quickstart:-Live-Streaming)
+  * [Video-on-Demand Streaming](https://github.com/awslabs/amplify-video/wiki/Quickstart:-Video-on-Demand)
+* [Video Resource Architecture](TBD)
+* [Customization](https://github.com/awslabs/amplify-video/wiki/Resource-Customization)
+* [F.A.Q.](TBD)
+* [Troubleshooting](TBD)
+* [Contribution Guidelines](https://github.com/awslabs/amplify-video/wiki/Contributions)
+  * [Project Structure](https://github.com/awslabs/amplify-video/wiki/Understanding-the-Codebase)
