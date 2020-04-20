@@ -61,26 +61,3 @@ Contains the help view for amplify video. Any new commands should show up here.
 Contains all supported commands defined in the amplify-plugin.json
 
 
-### Commit Style
-
-Current version: `Release`
-
-Using Cloudformation to deploy elemental: `False`
-
-Version number meaning: `x.y.z`
-
-`x` is major
-`y` is minor
-`z` is maintenance
-
-Commit messages must follow:
-
-```
-Release vx.y.z
-    
-Initial plugin to create the elemental resources to host a AWS Video Services
-
-- (Changes in details)
-
-Please note this uses lambda functions to deploy the resources as there is no cloudformation support for elemental yet.
-```
