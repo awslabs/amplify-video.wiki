@@ -8,6 +8,11 @@ The Live Streaming type will provide different origin architectures based on the
 
 Live Encoder -> MediaLive -> MediaStore and/or MediaPackage <-> CloudFront <-> Application
 
+### Live Stream Security
+
+Ingest into the Live Stream Resource is provided by a MediaLive Input Stream Key that is provided by Amplify-CLI when a new Video Resource is pushed or when you run 'amplify video get-info'. This key is used in the upstream encoder configuration, typically at the site of the live event. We automatically configure OBS with this key when you use 'amplify video setup-obs'
+
+Currently there is no implementation of authentication or authorization to live streams managed by Amplify Video. You can use the Amplify Auth component for user authentication in conjunction with Cloudfront Signed Cookies for temporary endpoint access.   
 
 ## Video-on-Demand
 
@@ -15,9 +20,25 @@ The Video-on-Demand has a bit more going on under the hood. This type provides b
 
 This resource type is dependent on the Amplify Auth and API Categories. API is (optionally) used to host our content management API and Auth allows us to control what content users can access.
 
-
 ### Video Plane
 Source File -> S3 -> Lambda -> MediaConvert -> S3 <-> CloudFront <-> Application
 
-### Content Management Plane
-DynamoDB <-> Lambda Resolver <-> Appsync & <-> CloudFront <-> Application
+### Content Management API
+Resolvers (DynamoDB/Lambda) <-> Appsync <-> Application
+
+
+### VOD Security
+
+If you add a Content Management API and CloudFront Distribution to your VOD Resource through Amplify Video, we implement an authorization scheme. Amplify Video creates an Auth and API resource in addition to the Video resource to authenticate users and authorize access to specific API endpoints that vend CloudFront Signed URLs and metadata.
+
+To sign the URLs, Amplify Video requires the CloudFront Key Pair generated and stored on your local development machine where Amplify-CLI can access it during the creation of the Video Resource. This key is securely stored in AWS Secrets Manager after you push the Video resource and is then used by a Lambda Function to sign content URLs.
+
+1. User Logs in via Cognito and Auth Component
+2. Application presents VOD assets for playback by creating an access URL from aws-video-exports.js (.json)
+
+https:// awsOutputVideo + /assetID/ + assetID + extension + token
+
+https://d2jyprsbv583cq.cloudfront.net/085feb2c-6e9f-5fb1-9c20-ead8479b4d5f/085feb2c-6e9f-5fb1-9c20-ead8479b4d5f.m3u8?Policy=foo&Key-Pair-Id=bar&Signature=foobar
+
+
+
