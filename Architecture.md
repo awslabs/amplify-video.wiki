@@ -13,9 +13,11 @@ Live Encoder -> MediaLive -> MediaStore and/or MediaPackage <-> CloudFront <-> A
 
 The Video-on-Demand has a bit more going on under the hood. This type provides both a "video plane" (similar to Live Streaming) and a "content management plane" necessary to index, authorize, and serve the content and associated metadata. 
 
+This resource type is dependent on the Amplify Auth and API Categories. API is (optionally) used to host our content management API and Auth allows us to control what content users can access.
+
 
 ### Video Plane
-Source File -> S3 -> MediaConvert -> S3 <-> CloudFront <-> Application
+Source File -> S3 -> Lambda -> MediaConvert -> S3 <-> CloudFront <-> Application
 
 ### Content Management Plane
-DynamoDB <-> Lambda Resolver <-> Appsync <-> Application
+DynamoDB <-> Lambda Resolver <-> Appsync & <-> CloudFront <-> Application
