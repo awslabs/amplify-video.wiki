@@ -26,8 +26,14 @@ Source File -> S3 -> Lambda -> MediaConvert -> S3 <-> CloudFront <-> Application
 ### Content Management API
 Resolvers (DynamoDB/Lambda) <-> Appsync <-> Application
 
+### VOD Source Upload
 
-### VOD Security
+Content is processed by your VOD Video Resource when assets are uploaded to the input S3 bucket listed in aws-video-exports. If you configure an API as part of the Resource, upload can be easily configured within your application by using the Storage class within the aws-amplify javascript, ios, and android library. This can be used in conjunction with the Auth resource to authenticate uploads.
+
+If you do not configure the the API as part of the Video resource, asset upload and authentication can be implemented in any method of your choosing (console, sdk, etc).
+
+
+### VOD Content Access Restrictions
 
 If you add a Content Management API and CloudFront Distribution to your VOD Resource through Amplify Video, we implement an authorization scheme. Amplify Video creates an Auth and API resource in addition to the Video resource to authenticate users and authorize access to specific API endpoints that vend CloudFront Signed URLs and metadata.
 
