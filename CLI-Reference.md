@@ -2,7 +2,7 @@
 
 To use this plugin you just need to configure a project using `amplify init`.
 
-Note: If you aren't developing a mobile/web app then it doesn't matter what language you choose.
+Note: If you aren't developing a mobile or web app then it doesn't matter what language you choose.
 
 ### amplify video add
 
