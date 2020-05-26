@@ -1,5 +1,3 @@
-# Monitoring Amplify Video Pipelines
-
 ### Adding CloudWatch events to Mediaconvert
 1. [Install and Configure the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
 1. Open a terminal window and run the following command to get your account specific mediaconvert endpoint.
