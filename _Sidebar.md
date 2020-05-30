@@ -5,7 +5,7 @@
 
 
 # Client
-[Video Exports](Application-Config.md)
+[Video Exports](./Application-Config.md)
 
 
 # Contributing
