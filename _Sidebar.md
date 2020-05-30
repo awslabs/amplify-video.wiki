@@ -5,7 +5,7 @@
 
 
 # Client
-[Video Exports](https://github.com/awslabs/amplify-video/wiki/Application-Config.md)
+[Video Exports](https://github.com/awslabs/amplify-video/wiki/Application-Config)
 
 
 # Contributing
