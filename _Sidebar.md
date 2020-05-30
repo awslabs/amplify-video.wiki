@@ -9,4 +9,4 @@
 
 
 # Contributing
-[Architecture](Architecture.md)
+[Architecture](Architecture)
