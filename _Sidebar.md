@@ -31,6 +31,8 @@
 
 [UnicornTrivia Workshop](https://github.com/awslabs/aws-amplify-unicorntrivia-workshop)
 
+[AWS Amplify Docs](https://docs.amplify.aws/)
+
 # Contributing
 [Contribution Guide](Contributions)
 
