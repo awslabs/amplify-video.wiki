@@ -1,12 +1,39 @@
-# Getting Started
+[About Amplify Video](Home)
+# CLI
+[Installation](Installation)
 
+[Amplify Video CLI](CLI-Reference)
 
-# Video Resource
+# Live
 
+[Live Streaming Quickstart](Live-Streaming)
 
-# Client
-[Video Exports](https://github.com/awslabs/amplify-video/wiki/Application-Config)
+# Video-on-Demand
 
+[Video-on-Demand Quickstart](Video-on-Demand)
+
+[Audio](audio)
+
+[Thumbnails](thumbs)
+
+[Monitoring](Monitoring)
+
+# Libraries
+[Video Exports](Application-Config)
+
+# Resources
+
+[F.A.Q.](faq)
+
+[Troubleshooting](Troubleshooting)
+
+[UnicornFlix Workshop](https://github.com/awslabs/unicornflix)
+
+[UnicornTrivia Workshop](https://github.com/awslabs/aws-amplify-unicorntrivia-workshop)
 
 # Contributing
+[Contribution Guide](Contributions)
+
 [Architecture](Architecture)
+
+[Codebase](Project-Navigation)
