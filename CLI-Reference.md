@@ -6,13 +6,13 @@ Note: If you aren't developing a mobile or web app then it doesn't matter what l
 
 ### amplify video add
 
-Command to configure the params for setting up a Video resource. The resource can be either for Live Streaming or Video-on-Demand. 
+Command to configure the parameters for setting up a Video resource. The resource can be either for Live Streaming or Video-on-Demand. 
 
 Run `amplify video push` or `amplify push` to create the resources in the cloud.
 
 ### amplify video update
 
-Command to update your params for your video setup.
+Command to update your parameters for your video setup.
 
 ### amplify video start
 
@@ -22,9 +22,9 @@ Command to start your video stream. This only works with Live Streaming resource
 
 Command to stop your video stream. This only works with Live Streaming resources.
 
-### amplify video setup
+### amplify video build
 
-Command to repush the CloudFormation dependancies to the S3.
+Command to rebuild the entire CloudFormation stack in the Build/ folder. Do this if zipping fails.
 
 ### amplify video push
 
@@ -32,15 +32,14 @@ Command to push a specific video project.
 
 ### amplify video get-info
 
-Command to return the CloudFormation outputs.
+Command to return the CloudFormation outputs and to regenerate `aws-video-exports` file.
 
 ### amplify video setup-obs
 
-Create and import a pre-configured profile into [OBS](https://obsproject.com/) for Live Streaming into your Video resource. This only works with Live Streaming resources.
+Create and import a pre-configured profile into [OBS](https://obsproject.com/) for Live Streaming into your Video resource. This only works with Live Streaming resources. If this command fails it will place the OBS folder inside your project which you can use the OBS import functionality.
 
 ### amplify video remove
 
 Command to remove a project that you have made. 
 
 To remove from the cloud you must run `amplify video push` or `amplify push`
-
