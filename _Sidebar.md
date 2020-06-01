@@ -4,6 +4,8 @@
 
 [Amplify Video CLI](CLI-Reference)
 
+[IAM Permissions](IAM-Permissions)
+
 # Live
 
 [Live Streaming Quickstart](Live-Streaming)
