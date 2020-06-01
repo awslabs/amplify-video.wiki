@@ -3,6 +3,10 @@
 These are built on top of the existing IAM recommendations found on the Amplify site [here](https://docs.amplify.aws/cli/usage/iam).
 
 ## Live
+<details>
+<summary>Expand</summary>
+<br>
+
 ```
 {
     "Version": "2012-10-17",
@@ -69,8 +73,13 @@ These are built on top of the existing IAM recommendations found on the Amplify 
     ]
 }
 ```
+</details>
 
-Video-on-Demand
+## Video-on-Demand
+<details>
+<summary>Expand</summary>
+<br>
+
 ```
 {
     "Version": "2012-10-17",
@@ -157,3 +166,4 @@ Video-on-Demand
     ]
 }
 ```
+</details>
