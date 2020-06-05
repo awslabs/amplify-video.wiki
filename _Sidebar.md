@@ -3,7 +3,7 @@
 
 [Installation](Installation)
 
-[CLI Referencezzs](CLI-Reference)
+[CLI Reference](CLI-Reference)
 
 [IAM Permissions](IAM-Permissions)
 
