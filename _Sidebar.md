@@ -3,7 +3,7 @@
 
 [Installation](Installation)
 
-[Amplify Video CLI](CLI-Reference)
+[CLI Referencezzs](CLI-Reference)
 
 [IAM Permissions](IAM-Permissions)
 
@@ -25,7 +25,8 @@
 
 [Monitoring](Monitoring)
 
-# Libraries
+# Client Integration
+
 [Video Exports](Application-Config)
 
 # Resources
@@ -41,6 +42,7 @@
 [AWS Amplify Docs](https://docs.amplify.aws/)
 
 # Contributing
+
 [Contribution Guide](Contributions)
 
 [Codebase](Project-Navigation)

@@ -2,9 +2,9 @@
 
 To extend Amplify Video to support audio only inputs two changes need to be made to the resource.
 1. The MediaConvert Job Template used by Amplify Video for transcoding media files needs to be changed to support audio files. In this walkthrough you will be creating a new Audio job template.
-1. The S3 input bucket events need to be updated to support common audio files (.mov, .mp3, etc.)
+1. The S3 input bucket events need to be updated to generate events from common audio files (.mov, .mp3, etc.)
 
-1.Let's start with initializing an project folder. Run the following commands and run through the amplify prompts to set up a basic amplify video project.
+Let's start with initializing an project folder. Run the following commands and run through the amplify prompts to set up a basic amplify video project.
 1. `mkdir audiotest`
 1. `cd audiotest`
 1. `amplify init`
