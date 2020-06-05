@@ -1,5 +1,6 @@
 [About Amplify Video](Home)
 # CLI
+
 [Installation](Installation)
 
 [Amplify Video CLI](CLI-Reference)
@@ -41,7 +42,5 @@
 
 # Contributing
 [Contribution Guide](Contributions)
-
-[Architecture](Architecture)
 
 [Codebase](Project-Navigation)
