@@ -8,7 +8,7 @@
 
 # Live
 
-[Getting Started with Live](Live-Streaming)
+[Getting Started with Live](Getting-Started-with-Live)
 
 # Video-on-Demand
 
