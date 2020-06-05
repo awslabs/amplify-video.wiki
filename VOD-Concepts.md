@@ -1,4 +1,4 @@
-### Video-on-Demand
+### Video-on-Demand Resource
 
 The Video-on-Demand resource provides both a "video plane" (similar to Live Streaming) and a "content management plane" necessary to index, authorize, and serve the content and associated metadata. 
 
