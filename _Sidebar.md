@@ -12,7 +12,7 @@
 
 # Video-on-Demand
 
-[Video-on-Demand Quickstart](Video-on-Demand)
+[Getting Started with VOD](Video-on-Demand)
 
 [Audio](audio)
 
