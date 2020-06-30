@@ -4,6 +4,8 @@ The Video-on-Demand resource provides both a "video plane" (similar to Live Stre
 
 This resource type is dependent on the Amplify Auth and API Categories. API is (optionally) used to host our content management API and Auth allows us to control what content users can access.
 
+![VoD Diagram](https://www.amplify-video.com/docs/AmplifyVideoVoDDiagram.png)
+
 ### Video Plane
 Source File -> S3 -> Lambda -> MediaConvert -> S3 <-> CloudFront <-> Application
 
