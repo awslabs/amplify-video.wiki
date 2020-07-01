@@ -25,7 +25,17 @@
 
 [Monitoring](Monitoring)
 
-## Content Management System
+## Content Management System - (Beta)
+
+[Creating API](ApiCreation)
+
+[Uploading Assets](UploadAssets)
+
+[Deleting Assets](DeleteAssets)
+
+[Listing/Access Assets](ListAssets)
+
+[Extending Schema](ExtendingSchema)
 
 # Client Integration
 
