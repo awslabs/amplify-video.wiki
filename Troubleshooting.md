@@ -14,6 +14,7 @@
 <details>
 <summary>Answer</summary>
 <br>
+
 First double check that your signed URL path is correct. You can easily do this by finding the output bucket in the S3 Console trying to find `/{item.video.id}/{item.video.id}.m3u8`. Note down the entire key (including anything before `/{item.video.id}` if any exists. Next take your token that was generated and find the Policy parameter, this is just a base64 encoded string so you can easily decode it using many different online tools like this [one](https://www.base64decode.org/). Compare the path with the one you noted before and ensure that both start with the exact same key.
 
 
@@ -48,14 +49,20 @@ First double check that your signed URL path is correct. You can easily do this 
 <details>
 <summary>Answer</summary>
 <br>
+
 1) Check to make sure that your object exists in the location you are trying to retrieve it from. Cloudfront & S3 both map back to the same key path in the output bucket. So double check that your object exists **EXACTLY** where you are trying to pull it from.
+
 1) If you are using Signed URLS, check that signed URLS are working properly, drop the link to your asset in your browser and verify you can download/view the file. If it shows access denied jump to the question about how to solve that.
+
 1) If both of these don't fix your issue cut a ticket.
+
 </details>
 
 ### Q: My player isn't working with Signed URLS.
 <details>
 <summary>Answer</summary>
 <br>
-1) We are requiring that every file being retrieved needs to use a token (URL parameters). For HLS, this means that every manifest and chunk request requires us to append that token to the end of it. For VideoJS we take advantage of the `beforeRequest` functionality to add in the token. For an implementation example see this gist: https://gist.github.com/wizage/1523dd1f6928e0d852042e6adbaf54cd
+
+1) We are requiring that every file being retrieved needs to use a token (URL parameters). For HLS, this means that every manifest and chunk request requires us to append that token to the end of it. For VideoJS we take advantage of the `beforeRequest` functionality to add in the token. For an implementation example see this gist. [Example code](https://gist.github.com/wizage/1523dd1f6928e0d852042e6adbaf54cd)
+
 </details>
