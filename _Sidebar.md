@@ -43,8 +43,6 @@
 
 # Resources
 
-[F.A.Q.](faq)
-
 [Troubleshooting](Troubleshooting)
 
 [UnicornFlix Workshop](https://github.com/awslabs/unicornflix)
