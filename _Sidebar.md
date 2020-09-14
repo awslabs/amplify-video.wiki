@@ -25,6 +25,8 @@
 
 [Monitoring](Monitoring)
 
+[Content Protection](Content Protection)
+
 ## Content Management System - (Beta)
 
 [Creating API](ApiCreation)
