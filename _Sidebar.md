@@ -27,11 +27,11 @@
 
 ## Javascript Client Integration
 
-[Playing Videos](PlayAssets)
+[Playing Videos](Play-Assets)
 
-[Uploading Assets](UploadAssets)
+[Uploading Assets](Uploading-Assets)
 
-[Querying Assets](QueryingAssets)
+[Querying Assets](Querying-Assets)
 
 [Video Exports](Application-Config)
 
