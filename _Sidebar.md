@@ -23,7 +23,15 @@
 
 [Monitoring](Monitoring)
 
+<<<<<<< HEAD
 [Content Management System](CMS)
+=======
+[Content Protection](Content-Protection)
+
+## Content Management System - (Beta)
+
+[Creating API](ApiCreation)
+>>>>>>> 4f25b24f7e8a1b73181dd6a2a7c0847537816afd
 
 ## Javascript Client Integration
 
@@ -36,8 +44,6 @@
 [Video Exports](Application-Config)
 
 # Resources
-
-[F.A.Q.](faq)
 
 [Troubleshooting](Troubleshooting)
 
