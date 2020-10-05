@@ -17,27 +17,21 @@
 
 [Getting Started with VOD](Getting-Started-with-VOD)
 
-[VOD Concepts](VOD-Concepts)
-
 [Audio](audio)
 
 [Thumbnails](thumbs)
 
 [Monitoring](Monitoring)
 
-## Content Management System - (Beta)
+[Content Management System](CMS)
 
-[Creating API](ApiCreation)
+## Javascript Client Integration
+
+[Playing Videos](PlayAssets)
 
 [Uploading Assets](UploadAssets)
 
-[Deleting Assets](DeleteAssets)
-
-[Listing/Access Assets](ListAssets)
-
-[Extending Schema](ExtendingSchema)
-
-# Client Integration
+[Querying Assets](QueryingAssets)
 
 [Video Exports](Application-Config)
 

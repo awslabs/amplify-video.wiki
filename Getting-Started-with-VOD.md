@@ -23,8 +23,7 @@ The production environment prompt determines if your resource will deploy a CDN 
 ? Is this a production enviroment? No
 ```
 
-The next set of prompts will configure a GraphQL API for hosting content endpoints. If you don't need a CMS, simply select 'no' to continue, otherwise read on.
-
+The next set of prompts will configure a GraphQL API for hosting content endpoints. If you don't need a CMS, simply select 'no' to continue, otherwise read on. The CMS is not required for Amplify Video to process your content.
 
 
 ```
@@ -50,7 +49,7 @@ Using service: Cognito, provided by: awscloudformation
 Successfully added auth resource
 ```
 
-Next, you'll create the API schema. You can start with your own schema or use one of the Amplify provided templates. Amplify Video will allow you to either append to your template or override. Finally, you can see the entire schema before commiting. Please DO NOT EDIT the lines below the comment statements, as these are necessary for Amplify Video to function.
+Next, you'll create the API schema. You can start with your own schema or use one of the Amplify provided templates. Amplify Video will allow you to either append to your template or override. Finally, you can see the entire schema before committing. Please DO NOT EDIT the lines below the comment statements, as these are necessary for Amplify Video to function.
 
 ```
 ? Do you want to configure advanced settings for the GraphQL API? No, I am done.
