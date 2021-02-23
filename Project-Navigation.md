@@ -60,4 +60,31 @@ Contains the help view for amplify video. Any new commands should show up here.
 
 Contains all supported commands defined in the amplify-plugin.json
 
+### Tests
+
+`./jest.config.js`
+
+Contains the configuration for Jest.
+
+`./tests/`
+
+Contains all the test suites, unit tests should go to the root of `tests` directory.
+
+`./tests/integration/`
+
+Contains the integration tests.
+
+`./scripts/headless`
+
+Contains scripts used by Jest to provide and delete resources in the cloud.
+
+Refer to this [section](test) to learn how to write new scripts.
+
+`./scripts/setup.js`
+
+Is responsible to init a new amplify project (amplify init) then add the amplify-video resources thanks to the headless mode then the tests will start. It is used by `globalSetup` inside `jest.config.js`
+
+`./scripts/teardown.js`
+
+When the tests have been ran, it will be responsible to destroy all previously created resources, thanks to `globalTeardown` also inside `jest.config.js` file.
 
