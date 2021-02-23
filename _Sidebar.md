@@ -52,3 +52,5 @@
 [Contribution Guide](Contributions)
 
 [Codebase](Project-Navigation)
+
+[Tests](Tests)
