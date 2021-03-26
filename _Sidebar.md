@@ -31,6 +31,8 @@
 
 [Playing Videos](Play-Assets)
 
+[Video Player]()
+
 [Uploading Assets](Uploading-Assets)
 
 [Querying Assets](Querying-Assets)
