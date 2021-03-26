@@ -38,6 +38,12 @@ Command to return the CloudFormation outputs and to regenerate `aws-video-export
 
 Create and import a pre-configured profile into [OBS](https://obsproject.com/) for Live Streaming into your Video resource. This only works with Live Streaming resources. If this command fails it will place the OBS folder inside your project which you can use the OBS import functionality.
 
+### amplify video setup-video-player
+
+Create and import a pre-configured video player inside your project source directory.
+It supports React, Vue, Ionic, Angular, Ember.
+For more information about video player code generation, [click here]().
+
 ### amplify video remove
 
 Command to remove a project that you have made. 
