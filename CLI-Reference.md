@@ -42,7 +42,7 @@ Create and import a pre-configured profile into [OBS](https://obsproject.com/) f
 
 Create and import a pre-configured video player inside your project source directory.
 It supports React, Vue, Ionic, Angular, Ember.
-For more information about video player code generation, [click here]().
+For more information about video player code generation, [click here](https://github.com/awslabs/amplify-video/wiki/Video-Player).
 
 ### amplify video remove
 
