@@ -7,3 +7,4 @@ It supports React, Vue, Ionic, Angular & Ember.
 Once the command ran successfully, the CLI will display you the component declaration to import inside your project.
 
 ### Video demo
+![](https://github.com/awslabs/amplify-video/wiki/images/video-player-demo.gif)
