@@ -7,4 +7,8 @@ It supports React, Vue, Ionic, Angular & Ember.
 Once the command ran successfully, the CLI will display you the component declaration to import inside your project.
 
 ### Video demo
+Here we have a React application, we have used the `setup-video-player` command to configure a video player for our IVS project.
+
+OBS has been configured previously for the purpose of the demo with the `setup-obs` command.
+
 ![](https://github.com/awslabs/amplify-video/wiki/images/video-player-demo.gif)
