@@ -1,3 +1,15 @@
+### Q: My deploy failed with <error>:
+<details>
+<summary>Answer</summary>
+<br>
+
+* Using Amplify Admin UI - This will fail due to not having correct permissions. The ticket for tracking this is: [#239](https://github.com/awslabs/amplify-video/issues/239). Follow the steps below for Permission Denied
+* Permission Denied - Update your IAM permissions for the role that is in the error message. The permissions needed are either Admin or found on the Permissions wiki page
+* Failed due to template not found - Run `amplify video build` and then run `amplify push` again
+* If you your error falls into none of these or these don't fix your issue. Please create a ticket!
+
+</details>
+
 ### Q: Why do my resources fail to deploy? </summary>
 <details>
 <summary>Answer</summary>
