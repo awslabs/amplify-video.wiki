@@ -26,7 +26,8 @@ Note the secret name as it’ll be needed later.
 In order to retrieve the key, the user will need to connect to AWS Secrets Manager and retrieve the key. 
 
 ```python
-    def get_secret():
+
+def get_secret():
 
     secret_name = <name of your secret>
     region_name = <region>
