@@ -19,7 +19,7 @@ When creating a signed URL, we create a [Policy statement](https://docs.aws.amaz
 ## Creating a signed URL
 
 ### Step 1 - Creating and Retrieving the key to/from Secrets Manager
-As a part of Amplify push, a keypair is created an uploaded to AWS Secrets Manager. This can be verified by going to the AWS Console and clicking on Secrets Manager. The secret name is in the format <amplifyprojectName>-<environment>-pem-<randomSetOfAlphaNumericLetters>. For example - myvodstreams-prod-pem-2phddnbg
+As a part of Amplify push, a keypair is created an uploaded to AWS Secrets Manager. This can be verified by going to the AWS Console and clicking on Secrets Manager. The secret name is in the format `<amplifyprojectName>-<environment>-pem-<randomSetOfAlphaNumericLetters>`. For example - `myvodstreams-prod-pem-2phddnbg`
 
 Note the secret name as it’ll be needed later. 
 
