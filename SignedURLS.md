@@ -144,7 +144,7 @@ export default withAuthenticator(ListView, true);
 
 ```
 
-Note that the signed URL is required for every file in the directory and not only for the initial manifest, since the video player will first get the manifest and then download all the subsequent fragments to play the video - the video player will need to be modified to append the signature to every request for a fragment. The token is valid for all files in the directory, hence there isn't a need to request a token for every fragment, the same initial token can be reused. Keep in mind, that if the length of the content is greater than the token validity, there will need to be additional logic to refresh the token "behind the scenes" to ensure there is no interruption in playback. 
+Note that the signed URL is required for every file in the directory and not only for the initial manifest. Since the video player will first get the manifest and then download all the subsequent fragments to play the video - the video player will need to be modified to append the signature to every request for a fragment. The token is valid for all files in the directory, therefore the same initial token can be reused. Keep in mind that if the length of the content is greater than the token validity, there will need to be additional logic to refresh the token "behind the scenes" so that there is no interruption in playback. 
 
 
 # Sources
