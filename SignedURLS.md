@@ -119,10 +119,9 @@ class ListView extends React.Component {
 
 		API.graphql(graphqlOperation(getVodAsset, videoObject)).then((response, error) => {
 					
-					console.log(response["data"]["getVodAsset"])
+
 					const token = response["data"]["getVodAsset"]["video"]["token"]
 					const videoId = response["data"]["getVodAsset"]["video"]["id"]
-					console.log(token)
 					this.setState({
 						token, videoId
 					})
@@ -134,8 +133,6 @@ class ListView extends React.Component {
 
 	render(){
 
-		//cd2b9016-f14b-448b-b602-a0372f429e06
-		//vod asset id - b5122cc3-4b46-479e-a98b-78f312ef2664
 		return <p>https://d3sdhpxwi5ukf4.cloudfront.net/{this.state.videoId}/{this.state.videoId}.m3u8{ this.state.token } </p>
 
 	}
