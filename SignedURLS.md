@@ -1,5 +1,3 @@
-# SignedURLs
-
 We now support the AWS best practice concerning the creation of signed URLs:
 [Choosing between trusted key groups (recommended) and AWS accounts](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-trusted-signers.html#choosing-key-groups-or-AWS-accounts)
 
