@@ -8,10 +8,12 @@ Once the command ran successfully, the CLI will display you the component declar
 
 ### Mobile video player specification
 
+The generated video player is using the specified libraries depending of the project type:
+
 | Type        | iOS           | Android  |  Web  |
 | ------------ |:-------------:| :-----:| :-----:|
 | VoD        | [VLCKit](https://github.com/videolan/vlckit) | [EXOPlayer](https://github.com/google/ExoPlayer) | [video.js](https://github.com/videojs/video.js) | 
-| IVS      | [IVS Player SDK (ios) ](https://docs.aws.amazon.com/ivs/latest/userguide/player-ios.html)      |  [IVS Player SDK (android)](https://docs.aws.amazon.com/ivs/latest/userguide/player-android.html)|[IVS Player SDK (web)](https://docs.aws.amazon.com/ivs/latest/userguide/player-android.html)|
+| IVS      | [IVS Player SDK (ios) ](https://docs.aws.amazon.com/ivs/latest/userguide/player-ios.html)      |  [IVS Player SDK (android)](https://docs.aws.amazon.com/ivs/latest/userguide/player-android.html)|[IVS Player SDK (web)](https://docs.aws.amazon.com/ivs/latest/userguide/player-web.html)|
 | Livestream | [VLCKit](https://github.com/videolan/vlckit)      |    [EXOPlayer](https://github.com/google/ExoPlayer) |[video.js](https://github.com/videojs/video.js) | 
 
 ### Video demo
