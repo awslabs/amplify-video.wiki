@@ -8,11 +8,11 @@ Once the command ran successfully, the CLI will display you the component declar
 
 ### Mobile video player specification
 
-| Type        | iOS           | Android  |
-| ------------ |:-------------:| -----:|
-| VoD        | [VLCKit](https://github.com/videolan/vlckit) | [EXOPlayer](https://github.com/google/ExoPlayer) |
-| IVS      | [IVS Player SDK](https://docs.aws.amazon.com/ivs/latest/userguide/player-ios.html)      |  [IVS Player SDK](https://docs.aws.amazon.com/ivs/latest/userguide/player-ios.html)|
-| Livestream | [VLCKit](https://github.com/videolan/vlckit)      |    [EXOPlayer](https://github.com/google/ExoPlayer) |
+| Type        | iOS           | Android  |  Web  |
+| ------------ |:-------------:| :-----:| :-----:|
+| VoD        | [VLCKit](https://github.com/videolan/vlckit) | [EXOPlayer](https://github.com/google/ExoPlayer) | [video.js](https://github.com/videojs/video.js) | 
+| IVS      | [IVS Player SDK (ios) ](https://docs.aws.amazon.com/ivs/latest/userguide/player-ios.html)      |  [IVS Player SDK (android)](https://docs.aws.amazon.com/ivs/latest/userguide/player-android.html)|[IVS Player SDK (web)](https://docs.aws.amazon.com/ivs/latest/userguide/player-android.html)|
+| Livestream | [VLCKit](https://github.com/videolan/vlckit)      |    [EXOPlayer](https://github.com/google/ExoPlayer) |[video.js](https://github.com/videojs/video.js) | 
 
 ### Video demo
 Here we have a React application, we have used the `setup-video-player` command to configure a video player for our IVS project.
