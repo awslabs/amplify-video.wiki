@@ -6,7 +6,7 @@ It supports React, Vue, Ionic, Angular, Ember, iOS & Android.
 `setup-video-player` command will configure the end component depending of your project settings. It is based on `video.js` video player, amplify video will detect if `video.js` dependency is installed or not and will do the necessary if needed. 
 Once the command ran successfully, the CLI will display you the component declaration to import inside your project.
 
-### Mobile video player specification
+### Video player specifications
 
 The generated video player is using the specified libraries depending of the project type:
 
