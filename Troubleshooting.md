@@ -75,6 +75,19 @@ First double check that your signed URL path is correct. You can easily do this 
 <summary>Answer</summary>
 <br>
 
-1) We are requiring that every file being retrieved needs to use a token (URL parameters). For HLS, this means that every manifest and chunk request requires us to append that token to the end of it. For VideoJS we take advantage of the `beforeRequest` functionality to add in the token. For an implementation example see this gist. [Example code](https://gist.github.com/wizage/1523dd1f6928e0d852042e6adbaf54cd)
+We require that every file being retrieved needs to use a token (URL parameters). For HLS, this means that every manifest and chunk request requires us to append that token to the end of it. For VideoJS we take advantage of the `beforeRequest` functionality to add in the token. For an implementation example see this gist. [Example code](https://gist.github.com/wizage/1523dd1f6928e0d852042e6adbaf54cd)
+
+</details>
+
+### Q: My environment isn't finding the Amplify Video plugin after installing with NPM
+<details>
+<summary>Answer</summary>
+<br>
+We've heard reports of some users having trouble installing Amplify Video and having the Amplify-CLI detect it's installation. If you've followed the instructions for install, but are seeing "Amplify CLI can NOT find plugin command: video add" try the following...
+
+* Remove and reinstall amplify-video.
+* After reinstalling, copy the absolute path of the plugin from the terminal output. For me this was /usr/local/lib/node_modules/amplify-category-video, but this may be different depending on your setup.
+* Run amplify plugin add and, when asked, paste the path you copied in the previous step.
+*You should now be able to use amplify-video in your project as per the docs.
 
 </details>
