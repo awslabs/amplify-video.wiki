@@ -25,8 +25,6 @@
 
 [Signed URLS](SignedURLS)
 
-[Content Management System](CMS)
-
 ## Javascript Client Integration
 
 [Playing Videos](Play-Assets)
